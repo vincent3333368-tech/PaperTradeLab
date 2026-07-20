@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": "7a0e23e4-75b8-4f8e-9d91-9ed4a0b76a10",
+      "email": "demo@papertrade.local",
+      "displayName": "Phase 10 Demo",
+      "passwordHash": "+qkTwM6pK5Xm1GgkbdZjJv6xhfw2cG/MI2b+jGHl1s4=",
+      "passwordSalt": "p91apBr1vj1s3zasU+Pn5w==",
+      "isAdmin": true,
+      "createdAt": "2026-07-17T00:00:00+00:00"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "e3e86218-f91e-4a1a-948a-24046bf11310",
+      "userId": "7a0e23e4-75b8-4f8e-9d91-9ed4a0b76a10",
+      "name": "全球市场测试账户",
+      "baseCurrency": "CNY",
+      "initialCash": 1000000,
+      "cash": 1000000,
+      "allowedMarkets": ["US", "CN", "JP", "KR"],
+      "strategyName": "多市场模拟练习",
+      "holdingHorizon": "中长期",
+      "maxPositionPercent": 30,
+      "allowShort": false,
+      "createdAt": "2026-07-17T00:00:00+00:00"
+    }
+  ],
+  "orders": [],
+  "executions": [],
+  "positions": [],
+  "ledger": [],
+  "portfolioSnapshots": [],
+  "tradeNotes": [],
+  "watchlist": [],
+  "priceAlerts": [],
+  "notifications": [],
+  "auditLogs": [],
+  "tradingPrinciples": [],
+  "learningCaseAttempts": []
+}

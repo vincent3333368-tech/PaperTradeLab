@@ -1,0 +1,10 @@
+bin/
+obj/
+/data/
+.release/
+.cli-home/
+.packages/
+.build-appdata/
+.test-runs/
+*.user
+*.suo
